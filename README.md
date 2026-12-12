@@ -1,7 +1,5 @@
 # Dr.Eggo_Usefull
 
-Roblox systems I reuse between projects. Take whatever you need.
-
 Discord: Dr.Eggo
 Roblox: kruiwagen17
 
